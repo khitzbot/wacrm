@@ -9,6 +9,18 @@ Versions follow [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 Pre-1.0, `MINOR` bumps cover new modules; `PATCH` bumps cover bug fixes
 and polish.
 
+## [Unreleased]
+
+### Added
+
+- **Real-estate starter.** Settings → Fields & tags → "Add real-estate
+  starter" adds client-type tags, contact fields (budget, preferred
+  areas, pre-approval, move timeline…), Buyers and Listings pipelines
+  and four quick replies in one click. Safe to repeat: anything with
+  the same name is skipped. No migration required.
+- `docs/real-estate-test-setup.md`: standing up a personal test copy
+  (Supabase, Meta WhatsApp test number, Vercel).
+
 ## [0.8.1] — 2026-07-10
 
 Fixes inbound chats fragmenting into multiple threads for the same
