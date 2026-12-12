@@ -2258,6 +2258,15 @@
       "textPlaceholder": "The message text to insert",
       "cancel": "Cancel",
       "save": "Save"
+    },
+    "realEstateStarter": {
+      "title": "Real-estate starter",
+      "adminRole": "Admin",
+      "description": "Adds Buyer, Seller, Tenant and other tags, contact fields such as budget, preferred areas and pre-approval, Buyers and Listings pipelines, and ready-made quick replies. Anything you already have with the same name is left alone.",
+      "button": "Add real-estate starter",
+      "applied": "Added {tags} tags, {customFields} fields, {pipelines} pipelines and {quickReplies} quick replies.",
+      "alreadyApplied": "The real-estate starter is already in place.",
+      "failed": "Couldn't add the real-estate starter."
     }
   },
   "SignupPage": {

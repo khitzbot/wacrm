@@ -2258,6 +2258,15 @@
       "textPlaceholder": "El texto del mensaje que se insertará",
       "cancel": "Cancelar",
       "save": "Guardar"
+    },
+    "realEstateStarter": {
+      "title": "Kit inicial inmobiliario",
+      "adminRole": "Admin",
+      "description": "Añade etiquetas como Comprador, Vendedor e Inquilino, campos de contacto como presupuesto, zonas preferidas y preaprobación, los embudos Compradores y Listados, y respuestas rápidas listas para usar. Lo que ya tengas con el mismo nombre no se modifica.",
+      "button": "Añadir kit inmobiliario",
+      "applied": "Se añadieron {tags} etiquetas, {customFields} campos, {pipelines} embudos y {quickReplies} respuestas rápidas.",
+      "alreadyApplied": "El kit inmobiliario ya está aplicado.",
+      "failed": "No se pudo añadir el kit inmobiliario."
     }
   },
   "SignupPage": {
